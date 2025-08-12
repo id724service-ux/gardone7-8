@@ -1,0 +1,19 @@
+{
+  "name": "hoseinmos/used-laptop-pricer",
+  "description": "Used Laptop Pricer WordPress plugin",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    { "name": "hoseinmos" }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "phpoffice/phpspreadsheet": "^1.28"
+  },
+  "autoload": {
+    "files": []
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10"
+  }
+}
